@@ -1,1 +1,1 @@
-Hello World!
+Please check the right hand side for help.
